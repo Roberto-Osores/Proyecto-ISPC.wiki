@@ -1,1 +1,1 @@
-Welcome to the Proyecto-ISPC wiki!
+Bienvenido a la wiki del repositorio grupal para el Modulo Programador del ISPC.
